@@ -191,7 +191,7 @@ function simulatePlayer0({ url, tls, universe, realmId, session, stillActive }) 
         graceTimer = setTimeout(() => {
           graceDone = true;
           if (!settled && others.size === 0) {
-            console.log(`Player0 left ${universe}/${realmId}`);
+            console.log(`Player0 left ${universe}/${realmId} after grace period`);
             finish('empty');
           }
         }, WELCOME_GRACE_MS);

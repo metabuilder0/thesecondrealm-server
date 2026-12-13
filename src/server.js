@@ -58,6 +58,7 @@ if (startBot) {
     url: `${scheme}://127.0.0.1:${port}`,
     tls: Boolean(tls),
   });
+  console.log('Bot spawned');
 }
 
 server.listen(port, '0.0.0.0', () => {
