@@ -172,7 +172,7 @@ function simulatePlayer0({ url, tls, universe, realmId, session, stillActive }) 
       }
       ws.send(encodeHello({
         nickname: NICKNAME,
-        guide: false,
+        guide: true,
         universe,
         realmId,
         x: position.x,
